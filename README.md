@@ -117,10 +117,10 @@ Combo frames the afterimages give way first.
 
 - **Announcer:** "Round… One / Two / Three… Fight!" and "Final Round… Fight!", using arcade QSound clips.
 - **KO cries:** the arcade's whole KO cries.
-- **Super sounds:** the Super start sound and the Super KO sound.
+- **Super sounds:** the Super start sound and the Super KO sound, with the loser's whole KO cry.
 - **Low-health ("pinch") songs** from the arcade. The OPTION MODE **MUSIC** line (SPC build) chooses **ARCADE** (default) or **NORMAL**, the SNES speed-up.
 - **Seamless round breaks:** the stage theme plays on between rounds.
-- **New music:** the arcade intro song, and Akuma's theme and low-health song.
+- **New music:** the arcade intro song, the Turbo character select theme (MSU-1 tracks already had it), and Akuma's theme and low-health song.
 
 ### 💿 MSU-1 build
 
