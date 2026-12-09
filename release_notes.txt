@@ -6,6 +6,15 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/ssf2t-snes-release
 
 
+v1.1 (build 357)
+--------------------------------------------------------------------------
+  * Character select: the arcade's Turbo select theme now plays in the
+    standard edition too (the MSU-1 edition already had it), with an
+    instrument mix matched to the arcade.
+  * Super Combo KO: the loser's whole KO cry now plays with the Super
+    KO sound (it was cut short and echoed).
+
+
 v1.0 (build 356) - first public release
 --------------------------------------------------------------------------
   Gameplay (arcade Turbo rules)
