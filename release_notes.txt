@@ -1,0 +1,70 @@
+SUPER STREET FIGHTER II TURBO - SNES PORT
+Release notes: every change in every release, newest first
+==========================================================================
+
+Both editions (standard and MSU-1) get every change unless a line says
+otherwise. Downloads: https://github.com/R1chP1mp/ssf2t-snes-release
+
+
+v1.0 (build 356) - first public release
+--------------------------------------------------------------------------
+  Gameplay (arcade Turbo rules)
+  * Turbo hit data, dizzy and chip damage for all 16 characters, with
+    the arcade's damage formula and defence table.
+  * Each character's new Turbo moves, timing and throws.
+  * Turbo's juggle rules, with a combo counter.
+  * Throw tech (half damage, land on your feet), Turbo proximity guard,
+    and reversals off air-reset landings.
+  * The SNES star speeds (0-3 stars) are kept, with less slowdown.
+
+  Super Combos
+  * The Super meter: fills on specials, hits and blocks, flashes SUPER
+    when full, resets each round.
+  * Every character's Super Combo, with the arcade's freeze,
+    afterimages, streak lines, start sound, cancel window and KO finish.
+  * The CPU uses Super Combos too.
+
+  Akuma
+  * Secret boss: under the arcade's conditions he replaces M. Bison in
+    match 12, with the Raging Demon entrance, arcade AI and his theme.
+  * Playable: cursor on Ryu, hold Select and press Fierce. Full arcade
+    move set, voices, portrait, ending, walk back, win pose and quote.
+
+  Old versions and colours
+  * Old (Super SF2) versions: hold Select and press Jab. Original SNES
+    moves and colours, no meter, Super Combos or throw tech.
+  * Turbo colours on the Jab button.
+
+  CPU
+  * Turbo CPU AI for all 16 fighters; the Turbo difficulty curve.
+
+  Game modes
+  * No bonus stages, as in the arcade.
+  * EXPERT BATTLE on the title menu: all 16 fighters, then Akuma as a
+    17th fight, with an ending grade.
+
+  Presentation
+  * Turbo character select (world map, 8 x 2 grid, full portraits) and
+    Turbo VS screen with "SPEED : TURBO n".
+  * Arcade attract mode: intro cut-ins, "Here comes a new challenger",
+    demo fights in the arcade's order, TURBO on the opening screen.
+  * Turbo ending illustrations and staff credits.
+  * Uncensored defeated portraits on the win and continue screens.
+  * OPTION MODE > PORTRAITS: OFF (default) or ON, faces under the life
+    bars as in the arcade (some stage sprites give way; see readme).
+
+  Animation
+  * New Turbo move frames from the GBA Revival port.
+  * The arcade's walk-back animations for 11 fighters and Akuma.
+
+  Sound and music
+  * Round-start announcer and the arcade's KO cries.
+  * Super start and Super KO sounds.
+  * Arcade low-health ("pinch") songs; OPTION MODE > MUSIC: ARCADE
+    (default) or NORMAL (SNES speed-up). Standard edition only.
+  * The stage theme plays on between rounds.
+  * The arcade intro song, Akuma's theme and his low-health song.
+
+  MSU-1 edition
+  * CD-quality arcade music (65 tracks), heavy-damage tracks 65-80,
+    Akuma's theme 15 and his heavy-damage track 81.
