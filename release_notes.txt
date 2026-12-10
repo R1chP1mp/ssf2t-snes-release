@@ -6,6 +6,17 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/ssf2t-snes-release
 
 
+v1.2 (build 359)
+--------------------------------------------------------------------------
+  * Akuma after a continue: picking Akuma on the continue screen now
+    gives his own sprites and colours (he was drawn with Ryu's frames
+    or the second Akuma's colours).
+  * Losing to the boss Akuma as Ryu: Ryu's continue-screen portrait is
+    now drawn correctly (it was taken for Akuma's).
+  * Akuma's beaten portraits (win screen and continue screen) use his
+    own colours (they were pink).
+
+
 v1.1 (build 357)
 --------------------------------------------------------------------------
   * Character select: the arcade's Turbo select theme now plays in the
