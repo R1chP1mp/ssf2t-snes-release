@@ -6,6 +6,79 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/ssf2t-snes-release
 
 
+v1.3 (build 377)
+--------------------------------------------------------------------------
+  Moves checked tick by tick against the arcade
+  * All fighters: hit and block reactions start on the arcade's tick;
+    walking pushes the opponent at the arcade's speed; the Super meter
+    rises on a special's first tick; hurt boxes, Super invincibility
+    and jump arcs follow the arcade; a point-blank fireball thrown as
+    its thrower is hit now trades.
+  * Ryu: the Hadoken and the Shinku Hadoken come out on the arcade's
+    tick; the Shinku Hadoken hits a staggered opponent as many times as
+    the arcade's.
+  * Ken: hit during his far roundhouse, he moves as in the arcade; his
+    Shoryureppa hits as the arcade's. Ken's and Sagat's fireballs
+    clash on the arcade's tick.
+  * Chun-Li: the Tenshou Kyaku is airborne (a hit knocks her down in
+    the air) and takes off and lands on the arcade's ticks; the
+    Spinning Bird Kick can hit on every spin.
+  * Fei Long's Rekkukyaku and Vega's Scarlet Terror are airborne too.
+  * Guile: the far roundhouse glides forward again; the Flash Kick is
+    drawn at the arcade's height.
+  * Blanka: his Super Combo's ball rolls on the floor and rebounds in
+    the air; the Vertical Roll arc, the backstep roll's landing and the
+    Super's hit spacing follow the arcade.
+  * E. Honda: Headbutt images, butt drop timing, and his Super Combo
+    at point-blank range and on landing as in the arcade. Oicho Throw
+    victims use the arcade's poses and heights.
+  * Dee Jay: the point-blank roundhouse Jackknife hits three times; the
+    Jackknife takes off and lands on time; the Jackknife Maximum's
+    follow-up hits come out as in the arcade.
+  * T. Hawk: the Typhoon spins, releases and slams as the arcade's.
+    T. Hawk's and Zangief's throw victims take the arcade's poses.
+  * Balrog: stands up from a crouch on time; the kick Super Combo's
+    first dash hits as in the arcade.
+  * M. Bison, Dee Jay and Cammy: Super Combos hit on the arcade's
+    ticks; Cammy's blocked Super no longer holds its rise. M. Bison's
+    Scissor Kicks leave the ground on time.
+  * Akuma: his full arcade movement; the Ashura Senku on the arcade's
+    timing; the double Zanku fires two real fireballs; his Zanku and
+    Shakunetsu balls use their own damage and burning knockdown; he
+    burns with the arcade's burn sprites.
+
+  Akuma and modes
+  * A continue after losing to the boss Akuma brings him back, entrance
+    and all, as in the arcade (it gave M. Bison).
+  * Expert Battle: the 17th fight shows Thailand from the start.
+  * Versus Battle: player 1's cursor no longer stops after two moves.
+  * Akuma's ending: the closing line on black, and the finale no longer
+    cut off at the bottom.
+
+  Look
+  * The arcade's text colours across the game: score row, timer, fight
+    messages, YOU WIN / YOU LOSE, the score tally, ranking, HERE COMES
+    A NEW CHALLENGER, menus and the staff roll; no stray dots in faded
+    text.
+  * Dithered life bars and blue fighter names, as in the arcade.
+  * Intro: Chun-Li and Cammy cut-ins at the arcade's size and colours;
+    Ryu's fireball stays in his hands until he throws it.
+  * VS screen: a redrawn logo.
+  * Attract mode: the demo fight's flag, voice and status bar are
+    right, and the challenger picks follow the arcade.
+  * Credits: the staff roll comes up one typed card at a time over
+    the credits fights, as in the arcade.
+  * Akuma's glide no longer flashes wrong colours with PORTRAITS ON.
+
+  Sound
+  * Guile's KO cry is no longer cut off when he lands.
+  * Ryu's and Dhalsim's KO cries play three times, not four.
+  * MSU-1 edition: the music no longer cuts out during the credits.
+
+  Speed
+  * Less slowdown at 3 stars, mostly when fireballs are on screen.
+
+
 v1.2 (build 359)
 --------------------------------------------------------------------------
   * Akuma after a continue: picking Akuma on the continue screen now
