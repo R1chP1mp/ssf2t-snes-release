@@ -54,9 +54,9 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 ### 🥊 Gameplay (arcade Turbo rules)
 
 - **Hit data:** Turbo's hit data, dizzy and chip damage for all 16 characters, with the arcade's damage formula and defence table.
-- **Moves:** each character's new Turbo moves, timing and throws.
+- **Moves:** each character's new Turbo moves, timing and throws, checked tick by tick against the arcade, and the throws against all 17 opponents.
 - **Juggles:** Turbo's juggle rules, with a combo counter.
-- **Throws and guarding:** throw tech (half damage, land on your feet), Turbo proximity guard, and reversals off air-reset landings.
+- **Throws and guarding:** throw tech (half damage, land on your feet; air throws too), Turbo proximity guard, and reversals off air-reset landings.
 - **Speed:** the SNES star speed settings (0–3 stars) are kept, with less slowdown at 1–3 stars.
 
 ### ⚡ Super meter and Super Combos
@@ -79,6 +79,7 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 
 - Turbo CPU AI for all 16 fighters, including the arcade CPU's reactions to fireballs.
 - The Turbo difficulty curve; the OPTION MODE difficulty follows it.
+- Computer fighters wear one of the eight colours at random, as in the arcade (M. Bison keeps his own).
 
 ### 🎮 Game modes
 
