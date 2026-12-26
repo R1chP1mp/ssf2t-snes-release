@@ -6,6 +6,162 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/ssf2t-snes-release
 
 
+v1.4 (build 388)
+--------------------------------------------------------------------------
+  New
+  * Blanka has his Turbo slide: down-forward + fierce. It passes under
+    fireballs and knocks down.
+  * Fei Long has his air throw: strong or fierce close to an opponent
+    in the air, with a direction held.
+  * Computer fighters wear one of the eight colours at random, as in
+    the arcade (M. Bison keeps his own). Against your own fighter they
+    never wear your colour.
+  * The air throws of Guile, Zangief, Vega and Cammy can be softened
+    (throw tech), as in the arcade.
+  * Akuma's ending asks for your initials, and your score goes into
+    the ranking.
+
+  All fighters
+  * Stun follows the arcade: every move's stun, the stronger stun of a
+    jump-in, and the small extra stun that Dhalsim, Vega, Guile, Cammy
+    and Dee Jay take. A hit that dizzies ends the juggle.
+  * Combos: a tick more to cancel a normal into a special, and the
+    arcade's time to cancel into a Super Combo.
+  * Fighters no longer sink into each other in the air or come out on
+    the wrong side.
+  * Attacks hit or miss a crouching opponent as in the arcade (47 of
+    them did not), and specials hit as many times as the arcade's.
+  * Throws checked against all 17 opponents: where the opponent is
+    held, on which side and in front or behind, when they are let go,
+    how they fly, land and get up. Thrown opponents no longer drop
+    below the bottom of the screen.
+  * Knockdowns, falls, hit reactions, blocking, burning, walks, normals
+    and specials are drawn in the arcade's place and with the arcade's
+    picture. Fighters lie on their shadows after a knockdown.
+  * Fighters come out of a block on time, and a KO's fall starts on
+    time.
+  * Super Combos: the hits and the last fall come on the arcade's
+    ticks.
+
+  Fighter by fighter
+  * Ryu: forward + strong / fierce glides smoothly; the close roundhouse
+    has its full range; the Hurricane Kick low in the air can always be
+    blocked.
+  * Ken: the close forward kick comes out again; the far roundhouse and
+    the crazy kicks push the opponent as in the arcade and no longer
+    pass over some crouching opponents; the air throw and the knee bash
+    do their full damage; the fierce Shoryuken at point-blank range can
+    always be blocked.
+  * E. Honda: the Oicho Throw has the right pictures, stun and get-up;
+    the Hundred Hand Slap goes on for as long as you mash and no longer
+    lunges too far; his Super Combo knocks down at the end of a combo;
+    the knee and the close kicks come out at the arcade's range.
+  * Blanka: the hops have their own pictures; the Electricity lasts as
+    long as the arcade's after a light tap; the Backstep Roll goes on
+    over an opponent it hits on the way up; the Super Combo's hits and
+    its timing in a combo; the Rock Crush range; the bite.
+  * Guile: back or forward + forward kick moves him; the Sonic Boom's
+    recovery and its point-blank hit; the roundhouse picks the right
+    kick by range.
+  * Chun-Li: the Kikoken comes out a tick sooner; the Lightning Legs
+    last as long as the arcade's; her throws leave no gap to walk
+    through.
+  * Zangief: the Super Combo's last slam and the Pile Driver always do
+    their full damage (they sometimes did almost none); the Super
+    carries an opponent who tries to walk or jump out of it; the
+    full-circle throws take the button as long as the arcade does, and
+    on its release too; the Spinning Pile Driver drifts the right way;
+    the Atomic Suplex and Flying Power Bomb no longer slide up and down.
+  * Dhalsim: the Yoga Blast's flame points the right way; the Yoga
+    Flame and Yoga Blast hit a tick sooner; the Teleport, jumps and
+    drills have the arcade's timing; the noogie gives its last hit; the
+    Super Combo combines after a normal.
+  * M. Bison: gets up on time (he was 8 ticks early); Psycho Crusher
+    and Scissor Kick timing; the Head Press and Devil Reverse fly at the
+    right height for every opponent; the crouching roundhouse's slide;
+    the walk is in step with its pictures.
+  * Sagat: the ground Tiger Shot recovers 8 ticks sooner; his Tiger
+    Shots keep their colours after Ryu's Super Combo.
+  * Balrog: the Turn Punch fills the Super meter by its charge; the
+    dash punches' timing; the walk.
+  * Vega: the Izuna Drop cannot be softened and has the arcade's reach;
+    the sliding roundhouse; the walk, stance and take-offs.
+  * Cammy: the Hooligan Combination's dive, grabs and slide, and she
+    pushes a standing opponent along; the air throw works with strong
+    and forward too and reaches opponents above her; her ground throws.
+  * T. Hawk: the Rising Hawk (Tomahawk Buster) reaches its full height
+    and hits crouching opponents; he gets up on time; the full-circle
+    throws take the button on its release too; the Condor Dive's
+    landing.
+  * Fei Long: Rekka Ken, hop kick, kick throw and Flame Kick timing.
+  * Dee Jay: the Air Slasher comes out a tick sooner and recovers 5
+    ticks sooner; his jumping fierce and his landings have the arcade's
+    hurt boxes; throws and get-up.
+  * Akuma: his standing jab no longer moves him forward; he cannot be
+    dizzied; he can act right after landing from an air fireball, and no
+    longer locks up when he throws one just after getting up; the double
+    air fireball no longer shows a garbled sprite; the Gou Hadoken hits
+    at point-blank range; the fierce one and the red fireball push back
+    as in the arcade; the helicopter kick's pictures; the Ashura Senku's
+    start.
+  * Old versions: an Old version against the same fighter keeps its own
+    colours, also when the button is held. Old T. Hawk and Old Zangief
+    hold their opponent at the right height.
+
+  Modes and score
+  * Time Challenge: the game no longer stops after a win with a new best
+    time as Chun-Li, Balrog, Vega or E. Honda.
+  * The round clock runs on while a Super Combo starts.
+  * Score: VITAL counts as in the arcade; a perfect against Akuma pays
+    80,000.
+  * The computer's guard ends on time against more moves, and its Super
+    Combos with E. Honda, Blanka and Cammy go on after they hit.
+  * Versus character select no longer slows down and misses presses when
+    both fighters have big portraits.
+
+  Look
+  * HERE COMES A NEW CHALLENGER is readable when someone joins on the
+    map, and has its colours on the win and VS screens.
+  * The fighters' blue names fade from white to blue as the arcade's.
+  * A double KO keeps the status bar's colours, and DOUBLE K.O. fades
+    from pink to blue. Time Challenge's TIME and clock are both gold.
+  * Portraits: Ryu picked with a held button no longer gets Akuma's
+    face, and a loser picked that way has the right colours on the win
+    and continue screens.
+  * Super Combos of Sagat, Cammy and T. Hawk no longer make a piece of
+    the stage vanish.
+  * Zangief's stage: the Super meter no longer cuts the front fence.
+  * Losing on time: Guile, Balrog, M. Bison and Akuma have the arcade's
+    pose. Balrog and Vega lie as in the arcade.
+  * The ranking's text no longer jumps in colour as it comes up, and
+    Akuma stands there himself after a game with him.
+  * A rare black flash for one frame is gone.
+
+  Endings
+  * Ryu's and Dee Jay's endings use the original colours; Guile holds up
+    the M. Bison he fought; Cammy's and T. Hawk's endings show M. Bison
+    after a fight with the boss Akuma.
+  * Akuma's ending: the winner stands in front, the uppercut has the
+    arcade's timing, GAME OVER is shaded and the last picture is whole.
+
+  Sound
+  * Voices, whooshes, hits and landings play on the arcade's moment for
+    every fighter: clean throw grunts, E. Honda's landings and throw
+    voice, Fei Long's Flame Kick fire, Ken's kicks, Chun-Li's Super,
+    Dhalsim's flames and Teleport, and many more.
+  * KO cries always play to the end.
+  * Win poses: Zangief's grunts, M. Bison's laugh and Guile's comb come
+    at the right moment.
+  * Akuma has his own voice on the continue screen. With two players the
+    announcer no longer says "Ryu wins" for him.
+
+  MSU-1 edition
+  * A fight no longer flashes for a frame before it fades in.
+
+  Speed
+  * Less slowdown at 3 stars, most of all on T. Hawk's stage.
+
+
 v1.3 (build 377)
 --------------------------------------------------------------------------
   Moves checked tick by tick against the arcade
