@@ -6,6 +6,99 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/ssf2t-snes-release
 
 
+v1.5 (build 392)
+--------------------------------------------------------------------------
+  New
+  * OPTION MODE > CLASSIC COLORS: OFF (default) or ON, in both
+    editions. With ON, the Jab button gives your fighter the classic
+    Super SF2 colours, with the Turbo moves, and every computer fighter
+    wears the classic colours too. The big portraits, the demo fights,
+    the ranking and the credits follow it. Akuma keeps his own colour,
+    the small faces keep theirs, and your own ending keeps the colour
+    you picked. If you wear the classic colours yourself, a computer
+    fighter who is the same as yours wears Turbo's Jab colours. With
+    OFF everything is as before: Turbo's colours on Jab, and computer
+    fighters in one of the eight colours at random, as in the arcade.
+  * The word SUPER on a full meter has the arcade's shades, from the
+    top to the bottom of each letter, with the full bar behind it. When
+    a meter fills up, the letters come in from both sides and shake, as
+    in the arcade.
+
+  All fighters
+  * Every move was played against the arcade's over a range of
+    distances, and those that hit or missed where the arcade's do not
+    were put right (the list by fighter is below).
+  * A fighter who is hit or blocks slides back in the arcade's steps, so
+    the later hits of moves that hit several times come out as in the
+    arcade: Chun-Li's roundhouse Spinning Bird Kick, Vega's Rolling
+    Crystal Flash, and the Super Combos of Dee Jay and Fei Long.
+  * Jumping attacks begun on the way up no longer pass over the heads of
+    Sagat, T. Hawk and Zangief.
+  * Standing attacks of Sagat, E. Honda, Guile, Balrog, T. Hawk and Dee
+    Jay no longer miss a walking Blanka or Chun-Li at some distances.
+  * Sagat, M. Bison, Chun-Li, Zangief and Blanka jump on the arcade's
+    arc. They came down a little too high, so Sagat's late jumping
+    strong and forward passed over an opponent.
+
+  Fighter by fighter
+  * Ryu, Ken and Akuma: the standing jab passes over a crouching Dee Jay,
+    as in the arcade. The Hurricane Kick in the air no longer flies
+    short when it begins at one point of the way up, and Ken's and
+    Akuma's no longer hits opponents it should pass over.
+  * Ken: the crazy kicks hit a crouching Dhalsim or Balrog as in the
+    arcade. When the first hit of his Super Combo or of two of the crazy
+    kicks is blocked, it pushes the opponent back.
+  * E. Honda: the Super Combo no longer loses its last hits at some
+    distances. The Oicho Throw's butt stomp lands on the opponent in the
+    credits fights too, where he came down far away, and in the corner
+    he stands and lands as in the arcade.
+  * Blanka: the short hop back hits a standing Sagat twice; the jump
+    back leaves the ground on time; the Super Combo's first hit pushes
+    an opponent who blocks it back.
+  * Guile: the Super Combo's third hit no longer passes over Chun-Li,
+    Guile or M. Bison when they block crouching.
+  * Chun-Li: the last turn of the forward Spinning Bird Kick hits a
+    crouching Ken, Guile or Chun-Li; the standing forward passes over a
+    crouching Dee Jay.
+  * Zangief: the lariats no longer hit from too far away as they start;
+    the knee drop with forward (jump, down + forward) is its own move,
+    not the short one.
+  * Dhalsim: the slides hit a crouching Blanka on time; the drills hit a
+    tick or two sooner and no longer pass a crouching Zangief at some
+    distances.
+  * Vega: the Scarlet Terror no longer misses a crouching Zangief at
+    some distances.
+  * T. Hawk: the standing strong passes over a crouching Zangief, Sagat,
+    Balrog or T. Hawk, as in the arcade; the standing roundhouse hits a
+    walking Blanka.
+  * Fei Long: the Rekkukyaku hits as many times as the arcade's; the
+    forward Flame Kick's second hit no longer passes over a Ken who
+    blocks crouching.
+  * Dee Jay: the standing jab hits a crouching Ryu, Ken or Akuma, and the
+    crouching forward a crouching Blanka, at every distance the arcade's
+    do.
+
+  Look
+  * The winner's feet are whole in the win poses. Parts of them were
+    missing now and then, as with Guile and his dog tags, or Akuma on
+    M. Bison's stage.
+  * SUPER goes on changing its colours after a KO, through the win pose
+    and while a Super Combo starts.
+  * Zangief and Dee Jay dance in their endings in the colours you
+    picked.
+
+  Sound and music
+  * Standard edition: the player select theme and both of Akuma's songs
+    play on the arcade's own instruments. Four of the instruments in
+    Akuma's songs were at the wrong pitch.
+  * Dhalsim's Yoga Teleport has the arcade's whole sound: it swells up
+    and is loud once, as he comes back.
+
+  Stability
+  * A rare freeze is fixed: a fight could stop on a black screen while
+    the music played on.
+
+
 v1.4 (build 388)
 --------------------------------------------------------------------------
   New
