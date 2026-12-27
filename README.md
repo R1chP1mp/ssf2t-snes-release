@@ -43,7 +43,7 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 | 🧓 **Old versions** | The original Super SF2 versions of every fighter, selectable |
 | 🤖 **CPU** | Turbo CPU AI for all 16 fighters and the Turbo difficulty curve |
 | 🎮 **Game modes** | No bonus stages, as in the arcade · **Expert Battle**: 16 fighters plus Akuma |
-| 🖼️ **Presentation** | Turbo character select and VS screens · Faces beside the life bars (PORTRAITS option) · Arcade attract mode · Turbo endings and staff credits · Uncensored defeated portraits |
+| 🖼️ **Presentation** | Turbo character select and VS screens · Faces beside the life bars (PORTRAITS option) · Classic Super SF2 colours (CLASSIC COLORS option) · Arcade attract mode · Turbo endings and staff credits · Uncensored defeated portraits |
 | 🎵 **Sound & music** | Round-start announcer · Arcade KO cries · Low-health songs with a MUSIC option · Seamless round breaks · Akuma's theme |
 | 💿 **MSU-1** | CD-quality arcade music, with heavy-damage tracks |
 
@@ -54,14 +54,14 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 ### 🥊 Gameplay (arcade Turbo rules)
 
 - **Hit data:** Turbo's hit data, dizzy and chip damage for all 16 characters, with the arcade's damage formula and defence table.
-- **Moves:** each character's new Turbo moves, timing and throws, checked tick by tick against the arcade, and the throws against all 17 opponents.
+- **Moves:** each character's new Turbo moves, timing and throws, checked tick by tick and over a range of distances against the arcade, and the throws against all 17 opponents.
 - **Juggles:** Turbo's juggle rules, with a combo counter.
 - **Throws and guarding:** throw tech (half damage, land on your feet; air throws too), Turbo proximity guard, and reversals off air-reset landings.
 - **Speed:** the SNES star speed settings (0–3 stars) are kept, with less slowdown at 1–3 stars.
 
 ### ⚡ Super meter and Super Combos
 
-- **The meter** fills on specials and on normal hits and blocks, flashes SUPER when full, and resets each round.
+- **The meter** fills on specials and on normal hits and blocks, flashes SUPER in the arcade's shades when full, and resets each round.
 - **Every character's Super Combo**, with the arcade's freeze, afterimages, streak lines and start sound, its cancel window, and the KO finish backdrop and text.
 - **The CPU uses Super Combos too.**
 
@@ -73,13 +73,14 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 ### 🧓 Old versions and colours
 
 - **Old (Super SF2) versions:** hold Select and press Jab. They use the original SNES moves and colours, with no meter, Super Combos or throw tech.
-- **Turbo colours** on the Jab button.
+- **Turbo colours** on the Jab button (with CLASSIC COLORS off, below).
+- **Classic colours:** the OPTION MODE line **CLASSIC COLORS** (both builds), **OFF** (default) or **ON**. With ON, the Jab button gives your fighter the classic Super SF2 colours, with the Turbo moves, and every computer fighter wears the classic colours too. The big portraits, demo fights, ranking and credits follow it. Akuma keeps his own colour. With OFF, Jab gives Turbo's colours and computer fighters wear random ones.
 
 ### 🤖 CPU
 
 - Turbo CPU AI for all 16 fighters, including the arcade CPU's reactions to fireballs.
 - The Turbo difficulty curve; the OPTION MODE difficulty follows it.
-- Computer fighters wear one of the eight colours at random, as in the arcade (M. Bison keeps his own).
+- Computer fighters wear one of the eight colours at random, as in the arcade (M. Bison keeps his own), or all wear the classic Super SF2 colours with CLASSIC COLORS on.
 
 ### 🎮 Game modes
 
@@ -121,7 +122,7 @@ Combo frames the afterimages give way first.
 - **Super sounds:** the Super start sound and the Super KO sound, with the loser's whole KO cry.
 - **Low-health ("pinch") songs** from the arcade. The OPTION MODE **MUSIC** line (SPC build) chooses **ARCADE** (default) or **NORMAL**, the SNES speed-up.
 - **Seamless round breaks:** the stage theme plays on between rounds.
-- **New music:** the arcade intro song, the Turbo character select theme (MSU-1 tracks already had it), and Akuma's theme and low-health song.
+- **New music:** the arcade intro song, the Turbo character select theme (MSU-1 tracks already had it), and Akuma's theme and low-health song. In the SPC build the select theme and Akuma's songs play on the arcade's own instruments.
 
 ### 💿 MSU-1 build
 
