@@ -17,7 +17,7 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 
 <p align="center">
   <img src="docs/title.png" width="384" alt="Title screen with TURBO">
-  <img src="docs/fight.png" width="384" alt="Ryu against Guile on Guile's stage">
+  <img src="docs/fight.png" width="384" alt="Ryu's Super Combo against Ken, with PORTRAITS on">
 </p>
 
 ---
