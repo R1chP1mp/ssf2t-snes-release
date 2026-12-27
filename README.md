@@ -93,6 +93,8 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 <p align="center">
   <img src="docs/select.png" width="384" alt="Turbo-style player select over the world map">
   <img src="docs/vs.png" width="384" alt="Turbo VS screen with SPEED">
+  <img src="docs/win_quote.png" width="384" alt="Ryu's win quote over Cammy's defeated portrait">
+  <img src="docs/option_mode.png" width="384" alt="Option Mode with the MUSIC, PORTRAITS and CLASSIC COLORS lines">
 </p>
 
 | Feature | Description |
