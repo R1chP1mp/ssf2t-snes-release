@@ -41,7 +41,7 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 | ⚡ **Super Combos** | Super meter and every character's Super Combo, with the arcade freeze, afterimages and KO finish |
 | 👹 **Akuma** | Secret boss with the Raging Demon entrance, and playable with his full arcade move set |
 | 🧓 **Old versions** | The original Super SF2 versions of every fighter, selectable |
-| 🤖 **CPU** | Turbo CPU AI for all 16 fighters and the Turbo difficulty curve |
+| 🤖 **CPU** | The computer plays from the arcade's own Turbo scripts: all 16 fighters and Akuma |
 | 🎮 **Game modes** | No bonus stages, as in the arcade · **Expert Battle**: 16 fighters plus Akuma |
 | 🖼️ **Presentation** | Turbo character select and VS screens · Faces beside the life bars (PORTRAITS option) · Classic Super SF2 colours (CLASSIC COLORS option) · Arcade attract mode · Turbo endings and staff credits · Uncensored defeated portraits |
 | 🎵 **Sound & music** | Round-start announcer · Arcade KO cries · Low-health songs with a MUSIC option · Seamless round breaks · Akuma's theme |
@@ -72,14 +72,14 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 
 ### 🧓 Old versions and colours
 
-- **Old (Super SF2) versions:** hold Select and press Jab. They use the original SNES moves and colours, with no meter, Super Combos or throw tech.
+- **Old (Super SF2) versions:** hold Select and press Jab. They use the original SNES moves and colours, with no meter, Super Combos or throw tech, and were compared move by move with the original game.
 - **Turbo colours** on the Jab button (with CLASSIC COLORS off, below).
 - **Classic colours:** the OPTION MODE line **CLASSIC COLORS** (both builds), **OFF** (default) or **ON**. With ON, the Jab button gives your fighter the classic Super SF2 colours, with the Turbo moves, and every computer fighter wears the classic colours too. The big portraits, demo fights, ranking and credits follow it. Akuma keeps his own colour. With OFF, Jab gives Turbo's colours and computer fighters wear random ones.
 
 ### 🤖 CPU
 
-- Turbo CPU AI for all 16 fighters, including the arcade CPU's reactions to fireballs.
-- The Turbo difficulty curve; the OPTION MODE difficulty follows it.
+- The computer plays from the arcade's own Turbo scripts, all 16 fighters and Akuma: every attack, approach and reaction, picked the way the arcade picks them.
+- The difficulty settings are the SNES game's own.
 - Computer fighters wear one of the eight colours at random, as in the arcade (M. Bison keeps his own), or all wear the classic Super SF2 colours with CLASSIC COLORS on.
 
 ### 🎮 Game modes
