@@ -6,6 +6,103 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/ssf2t-snes-release
 
 
+v1.6 (build 401)
+--------------------------------------------------------------------------
+  Stability
+  * A freeze is fixed: when SELECT was held as the map between two
+    one-player fights ended, the game stopped on a black screen. The
+    button CONFIG screen opens again, as in the original game.
+
+  Computer fighters
+  * All 17 computer fighters play from the arcade's own scripts: every
+    attack, approach and answer to what you do, picked the way the
+    arcade picks them. Until now they had about half of them. The
+    difficulty settings are as they were, and on the whole the computer
+    is neither harder nor easier.
+  * They answer an opponent who jumps at them from above, which most of
+    them never did, and in their own jumps they strike at the arcade's
+    height.
+  * They choose between close and far punches and kicks at the arcade
+    computer's distances, and no longer throw out of a crouch where the
+    arcade's give a crouching punch or kick.
+  * Ryu and Ken use the Hurricane Kick in the air, and the Hurricane
+    Kicks of Ryu, Ken and Akuma turn as often as the arcade computer's.
+    Ryu's forward + strong and forward + fierce glide as far as they do
+    there.
+  * E. Honda steps forward with the Hundred Hand Slap.
+  * Blanka uses his slide, and drifts back out of the Vertical Rolling.
+  * Guile uses the spinning back knuckle from afar, his favourite attack
+    in the arcade, and steps in with forward + forward kick and with the
+    far roundhouse.
+  * Zangief tries the Spinning Pile Driver much more often, and T. Hawk
+    the Mexican Typhoon from as far away as in the arcade.
+  * Dhalsim goes on with his attack after a Yoga Teleport. He used to
+    forget it.
+  * M. Bison and Guile no longer take player 1 for idle after half the
+    time, and they notice an idle player 2 too.
+  * Sagat's Tiger Knee starts from the arcade's distance.
+  * Balrog no longer mixes up his crouching punches and kicks.
+  * Cammy throws after blocking or getting up, and Chun-Li and Vega
+    throw from the right distance after a hit up close.
+  * Fei Long's Rekka Ken and M. Bison's Scissor Kicks no longer go too
+    far. Fei Long's Rekka Ken chain is as quick as the arcade's, his hop
+    kick goes forward, and he can throw after it.
+  * You can no longer soften (throw tech) the computer Zangief's
+    full circle + kick and Spinning Pile Driver, or the computer Vega's
+    Izuna Drop, as in the arcade.
+  * Five throws of the computer do the arcade's full damage: E. Honda's
+    strong, Chun-Li's fierce, Ken's roundhouse and both of M. Bison's.
+
+  Old versions, compared move by move with the original game
+  * The fireballs of two Old fighters meet and cancel again. They flew
+    through each other and hit both players.
+  * Blanka: the Vertical Rolling is as high as in the original game. It
+    was a low hop, and the short one went backwards.
+  * T. Hawk: he comes down after the Tomahawk Buster; he could hang in
+    the air for the rest of the round. The Mexican Typhoon shows its
+    own pictures and lets go in the right place.
+  * Ryu: the Hurricane Kick turns once, twice or three times, by
+    strength. One wrong picture when he is thrown is gone.
+  * E. Honda: jab into the Hundred Hand Slap hits three times again.
+  * Zangief: rapid jabs change to the far one at his own distance.
+  * Guile's hop kick and Balrog's fierce straight up have their whoosh
+    again, and Chun-Li's close roundhouse has only her voice.
+
+  Your fighters
+  * Sagat: the Tiger Knee moves in before he jumps, further with a
+    stronger kick, so it reaches opponents it used to miss. The
+    roundhouse one can hit up to the top of its rise.
+  * Blanka: the hop back shows the arcade's pictures all the way.
+  * Ryu: his first fireball after switching on could, very rarely, fly
+    down at a slant like Akuma's.
+
+  The end of a round
+  * The game no longer stands still after a KO to load its sounds, so
+    the winner's pose comes as soon as in the arcade.
+  * The win laughs of Sagat, E. Honda, Chun-Li and Blanka play cleanly
+    to the end.
+  * TIME OVER stays up as long as in the arcade.
+
+  Sound and music
+  * Cammy says both of her calls in her Super Combo, "Cannon Drill" and
+    "Thrust Kick". Sagat's starts with the arcade's shout.
+  * The sound at the start of every Super Combo comes sooner.
+  * Dhalsim's Yoga Teleport sounds on the arcade's moment and as loud
+    as there.
+  * Standard edition: with MUSIC on ARCADE, the stage's music plays on
+    after a double KO. The next round used to be silent until the
+    low-health song.
+
+  Look
+  * PORTRAITS on: the faces are level with the names, and at HERE COMES
+    A NEW CHALLENGER they leave together with the life bars.
+  * When a second player joins after a KO, the character select comes up
+    clean. It had scraps of colour in the corners and no boxes behind
+    the portraits.
+  * Credits: the last cards are arranged anew, and the last fight runs
+    without text.
+
+
 v1.5 (build 392)
 --------------------------------------------------------------------------
   New
