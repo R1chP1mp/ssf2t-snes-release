@@ -6,6 +6,43 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/ssf2t-snes-release
 
 
+v1.7 (build 404)
+--------------------------------------------------------------------------
+  World map
+  * The Soviet Union's flag is whole again, on the character select and
+    between the fights. Its top half was gray, with scraps of letters
+    over it.
+
+  Points and texts for combos, as in the arcade
+  * After a Super KO the SUPER COMBO FINISH text now always comes, with
+    its points. It often stayed away, and its points with it, when
+    E. Honda, Blanka, Chun-Li, M. Bison, Balrog, Fei Long, Dee Jay or
+    Zangief won that way, and T. Hawk's was cut short.
+  * The Super Combo's bonus counts the combo's other hits too, not only
+    the Super's own.
+  * A KO by the second or a later hit of a Super no longer pays 200 to
+    2,200 points too much.
+  * When both fighters go down together, a Super Combo's bonus is no
+    longer doubled: a Super of several hits pays it once, without
+    FINISH, and a Super of one hit shows and pays nothing.
+  * A KO by a combo without a Super shows FINISH under the number of
+    hits, and the combo's points count double.
+
+  Attract mode
+  * The ranking shows a fighter picked at random, on their own stage.
+    It used to start with Ryu every time, go through the fighters in a
+    fixed order and put them on any of eight stages.
+  * The ranking has Turbo's names: POO, SIN, KID, MIN and MCH. If you
+    leave your initials empty, it says CAP.
+
+  Vega
+  * The medium and heavy Rolling Crystal Flash combo after a light kick
+    or punch. The roll's second hit could come too late, and the
+    opponent blocked the rest.
+  * Without his claw, the roll's kicks reach as far as with it. They
+    reached a little too far.
+
+
 v1.6 (build 401)
 --------------------------------------------------------------------------
   Stability
