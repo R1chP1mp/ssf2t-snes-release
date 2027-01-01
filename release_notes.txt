@@ -6,6 +6,57 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/ssf2t-snes-release
 
 
+v1.10 (build 430)
+--------------------------------------------------------------------------
+  Akuma and the Old versions in every mode
+  * Both can now be picked in Group Battle (Match Play and Elimination)
+    and in Tournament Battle, the same way as in the other modes: put the
+    cursor on Ryu, hold Select and press Fierce for Akuma; hold Select
+    and press Jab for a fighter's Old version.
+  * The computer can draw Akuma too, in the Tournament and in Group
+    Battle with PLAYER SELECT on AUTO. It never draws an Old version.
+  * Akuma has his own line on Versus Battle's RESULT screen, under
+    M. Bison, with his own record. His matches used to count as Ryu's.
+
+  Akuma
+  * After losing to a second player he comes back as Akuma on the
+    character select. Ryu's portrait could show instead, and stay there
+    when Akuma was picked again.
+  * The computer Akuma's strong and fierce red fireballs do the arcade's
+    damage. They did less than half of it.
+  * As the secret boss: M. Bison lies on the floor from the first moment
+    after the white screen, and with PORTRAITS on the faces are there at
+    once. Bison still stood there for one frame.
+
+  Other fighters
+  * E. Honda: his Hundred Hand Slap is no longer scrambled now and then
+    at 1 to 3 stars (since v1.4).
+  * Chun-Li: the last kicks of her Super Combo are no longer scrambled
+    now and then at 1 to 3 stars when they miss.
+  * M. Bison lies a little higher after a knockdown, level with his
+    shadow like the others.
+
+  Status bar
+  * At HERE COMES A NEW CHALLENGER! the Super bars slide off the screen
+    with the rest of the status bar. They stayed on the stages of Ryu,
+    Blanka, Guile, Zangief, Cammy and Dee Jay.
+  * The stars for rounds won are centered over the portraits' place and
+    no longer cover the end of the life bar. A single star stands in the
+    outer place.
+
+  Intro and title screen
+  * The sound of Ryu's fireball comes as he lets it go. It was about a
+    second and a half early.
+  * A soft reset no longer leaves the intro or the title screen
+    glitched.
+  * Pressing Start just before the intro cuts to another fighter no
+    longer scrambles the title screen.
+
+  Stage select in Versus and Group Battle
+  * The country names under the gray flags are gray, as in the original
+    SNES game, and no longer blink.
+
+
 v1.9 (build 411)
 --------------------------------------------------------------------------
   Blanka
