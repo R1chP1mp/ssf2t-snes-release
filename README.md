@@ -40,7 +40,7 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 | 🥊 **Gameplay** | Turbo hit data, damage, dizzy and timing · Juggles with a combo counter · Throw tech · Proximity guard |
 | ⚡ **Super Combos** | Super meter and every character's Super Combo, with the arcade freeze, afterimages and KO finish |
 | 👹 **Akuma** | Secret boss with the Raging Demon entrance, and playable with his full arcade move set |
-| 🧓 **Old versions** | The original Super SF2 versions of every fighter, selectable |
+| 🧓 **Old versions** | The original Super SF2 versions of every fighter, selectable in every mode |
 | 🤖 **CPU** | The computer plays from the arcade's own Turbo scripts: all 16 fighters and Akuma |
 | 🎮 **Game modes** | No bonus stages, as in the arcade · **Expert Battle**: 16 fighters plus Akuma |
 | 🖼️ **Presentation** | Turbo character select and VS screens · Faces beside the life bars (PORTRAITS option) · Classic Super SF2 colours (CLASSIC COLORS option) · Arcade attract mode · Turbo endings and staff credits · Uncensored defeated portraits |
@@ -68,11 +68,11 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 ### 👹 Akuma
 
 - **Secret boss:** under the arcade's conditions he replaces M. Bison in match 12, with the Raging Demon entrance, his arcade AI and his own theme.
-- **Playable:** put the cursor on Ryu, hold Select and press Fierce. He has his full arcade move set and no Super Combo (as in the arcade), his arcade voices, and his own portrait, ending, walk back, win pose and win quote.
+- **Playable in every mode:** put the cursor on Ryu, hold Select and press Fierce. He has his full arcade move set and no Super Combo (as in the arcade), his arcade voices, and his own portrait, ending, walk back, win pose and win quote.
 
 ### 🧓 Old versions and colours
 
-- **Old (Super SF2) versions:** hold Select and press Jab. They use the original SNES moves and colours, with no meter, Super Combos or throw tech, and were compared move by move with the original game.
+- **Old (Super SF2) versions, in every mode:** hold Select and press Jab. They use the original SNES moves and colours, with no meter, Super Combos or throw tech, and were compared move by move with the original game.
 - **Turbo colours** on the Jab button (with CLASSIC COLORS off, below).
 - **Classic colours:** the OPTION MODE line **CLASSIC COLORS** (both builds), **OFF** (default) or **ON**. With ON, the Jab button gives your fighter the classic Super SF2 colours, with the Turbo moves, and every computer fighter wears the classic colours too. The big portraits, demo fights, ranking and credits follow it. Akuma keeps his own colour. With OFF, Jab gives Turbo's colours and computer fighters wear random ones.
 
@@ -86,6 +86,8 @@ Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1
 
 - **No bonus stages**, as in the arcade.
 - **Expert Battle** (new title-menu line): all 16 fighters, then Akuma as a 17th fight, with an ending grade.
+- **Group Battle and Tournament Battle** take Akuma and the Old versions too, and the computer can draw Akuma there.
+- **Versus Battle** keeps a record of its own for Akuma on the RESULT screen.
 - Tournament Battle keeps its HANDICAP VS screen.
 
 ### 🖼️ Presentation
